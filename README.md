@@ -32,6 +32,7 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Dynamic and reflective problem-solving through thought sequences
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
 
+- [Audital](https://github.com/abibismail/audital-mcp-server) - Deterministic <1ms MCP guardrail gate, live post-action readback, and offline-verifiable Ed25519 cryptographic receipts for AI agents.
 ## Official Servers
 
 Official integrations are maintained by companies building production ready MCP servers for their platforms.
